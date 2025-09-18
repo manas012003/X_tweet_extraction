@@ -1,0 +1,28 @@
+
+# Core
+pandas>=2.2
+pyarrow>=17.0.0
+numpy>=1.26
+pydantic>=2.7
+tqdm>=4.66
+pyyaml>=6.0.1
+regex>=2024.5.15
+
+# Web scraping
+snscrape>=0.7.0.20230622
+aiohttp>=3.9.5
+beautifulsoup4>=4.12.3
+fake-useragent>=1.5.1
+
+# NLP / features
+scikit-learn>=1.5.1
+nltk>=3.9.1
+
+# Viz
+matplotlib>=3.9.0
+
+# Optional (uncomment if you want sentence embeddings)
+# sentence-transformers>=3.0.1
+
+# Testing
+pytest>=8.2.0
